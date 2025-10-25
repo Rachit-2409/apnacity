@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-ubuntu: "Ubuntu", sans-serif;
+  --font-raleway: "Raleway", sans-serif;
+   --color-primary-purple : #D489DB;
+  --color-primary-blue : #5B77FF;
+  --color-primary-black : #161828;
+  --color-secondary-blue : #0B1035;
+  --color-primary-grey : #F4F6F8;
+ 
+}
+
+:root{
+ 
+
+}
+
+.container {
+  @apply mx-auto;
+}
+
+@layer base {
+  h1 {
+    @apply font-raleway text-5xl font-extrabold leading-[1.1] text-primary-black;
+  }
+  h2 {
+    @apply font-raleway text-4xl font-semibold;
+  }
+  h3 {
+    @apply font-raleway text-3xl font-semibold;
+  }
+  li, a, p {
+    @apply font-ubuntu text-base;
+  }
+}
+
+ul {
+  @apply m-0;
+}
+
+button{
+  @apply  z-10 px-8 py-2 relative overflow-hidden border-b-3 bg-white border-primary-blue before:content-[''] before:z-[-1] before:absolute before:inline-block before:h-[110%] before:w-[110%] before:bg-primary-blue before:top-0 before:left-0 text-primary-black before:translate-y-20 hover:before:translate-0 before:transition-all before:duration-500 before:ease-in-out  hover:text-white ease-in-out duration-500
+}

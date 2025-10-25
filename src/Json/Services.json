@@ -1,0 +1,46 @@
+{
+  "sectionTitle": "Our Services",
+  "sectionSubtitle": "Reliable solutions, real results. Trusted & Expertise.",
+  "services": [
+    {
+      "id": "it_service",
+      "icon": "<FaGlobe />",
+      "title": "IT Service",
+      "description": "Smart Solutions. Secure Systems. Seamless Support.",
+      "linkText": "Know More",
+      "colorClass": "bg-primary-blue"
+    },
+    {
+      "id": "loan_finance",
+      "icon": "<RiMoneyRupeeCircleFill />",
+      "title": "Loan & Finance",
+      "description": "Empowering Your Goals with the Right Loan Solutions.",
+      "linkText": "Know More",
+      "colorClass": "bg-primary-grey"
+    },
+    {
+      "id": "consulting_services",
+      "icon": "<IoIosChatbubbles />",
+      "title": "Consulting Services",
+      "description": "Solving Today’s Problems with Tomorrow’s Vision.",
+      "linkText": "Know More",
+      "colorClass": "bg-primary-grey"
+    },
+    {
+      "id": "marketing_advertising",
+      "icon": "<HiSpeakerphone />",
+      "title": "Marketing & Advertising",
+      "description": "From Awareness to Conversion — We’ve Got You Covered.",
+      "linkText": "Know More",
+      "colorClass": "bg-primary-purple"
+    },
+    {
+      "id": "buy_sell_invest",
+      "icon": "<BsBuildingsFill />",
+      "title": "Buy, Sell, Invest.",
+      "description": "Find your dream property, sell with confidence, and grow your investments.",
+      "linkText": "Know More",
+      "colorClass": "bg-primary-blue"
+    }
+  ]
+}
