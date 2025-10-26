@@ -5,6 +5,8 @@ import { RiMoneyRupeeCircleFill } from "react-icons/ri";
 import { BsBuildingsFill } from "react-icons/bs";
 import { IoIosChatbubbles } from "react-icons/io";
 import { HiSpeakerphone } from "react-icons/hi";
+import { IoIosArrowForward } from "react-icons/io";
+
 const ServicesC = () => {
     const icon ={
         "<FaGlobe />" : <FaGlobe />,
@@ -12,8 +14,6 @@ const ServicesC = () => {
         "<IoIosChatbubbles />" : <IoIosChatbubbles />,
         "<HiSpeakerphone />" : <HiSpeakerphone />,
         "<BsBuildingsFill />" : <BsBuildingsFill />
-
-
     }
   return (
 <section className="py-16">
@@ -24,42 +24,17 @@ const ServicesC = () => {
     <p className="text-lg md:text-xl mb-8 text-gray-600">
       {Services.sectionSubtitle}
     </p>
+<div className='mt-8 flex flex-wrap justify-between'>
+    {Services.services.map((element, index)=>{return <div className={`${element.colorClass} m-2 p-8 ${index <= 2 ? 'lg:w-[calc(100%/3-1.1rem)]' : 'lg:w-[calc(100%/2-1rem)]'} ${index == 1 || index == 2 ? 'text-secondary-blue' : 'text-white'} rounded-xl md:w-[calc(100%/2-1rem)] w-full`}>
+      <span className='text-3xl mb-2 inline-block'>{icon[element.icon]}</span>
+      <h4 className={`text-lg lg:text-xl font-semibold mb-2`}>{element.title}</h4>
+      <p className='text-lg mb-6'>{element.description}</p>
+      <a href="#" className='flex items-center gap-2'>Know More <IoIosArrowForward />
+</a>
 
-    {/* First row — 3 cards */}
-    <div className="flex flex-wrap gap-6 mb-8">
-      {Services.services.slice(0, 3).map((element, index) => (
-        <div
-          key={index}
-          className={`${element.colorClass} w-full sm:w-[calc(50%-1.55rem)] lg:w-[calc(33.333%-1rem)] p-6 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300`}
-        >
-          <span className="text-4xl mb-4 inline-block text-primary-purple">
-            {icon[element.icon]}
-          </span>
-          <h3 className="text-2xl font-semibold mb-2">{element.title}</h3>
-          <p className="text-base lg:text-lg text-gray-700">
-            {element.description}
-          </p>
-        </div>
-      ))}
-    </div>
-
-    {/* Second row — 2 cards */}
-    <div className="flex flex-wrap gap-6">
-      {Services.services.slice(3).map((element, index) => (
-        <div
-          key={index}
-          className={`${element.colorClass} w-full sm:w-[calc(50%-1.5rem)] lg:w-[calc(50%-0.75rem)] p-6 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300`}
-        >
-          <span className="text-4xl mb-4 inline-block text-primary-purple">
-            {icon[element.icon]}
-          </span>
-          <h3 className="text-2xl font-semibold mb-2">{element.title}</h3>
-          <p className="text-base lg:text-lg text-gray-700">
-            {element.description}
-          </p>
-        </div>
-      ))}
-    </div>
+    </div>})}
+</div>
+   
   </div>
 </section>
 
