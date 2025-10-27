@@ -34,7 +34,7 @@ const HeroSection = () => {
             with Technology, Property Solutions & Marketing Expertise
           </h1>
 
-          <p className="mt-6 text-gray-700 text-lg lg:text-xl max-w-lg">
+          <p className="mt-6 text-gray-700 text-lg lg:text-xl max-w-lg text-center lg:text-left">
             We help companies grow faster through technology, marketing, and
             innovative real estate solutions.
           </p>
